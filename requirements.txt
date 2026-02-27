@@ -1,0 +1,9 @@
+# Document Health Improvement Service
+fastapi>=0.115,<1
+uvicorn[standard]>=0.32,<1
+pydantic>=2
+pydantic-settings>=2
+numpy>=1.24,<3
+opencv-python-headless>=4.8,<5
+# Optional: uncomment for YOLO ROI detection
+# ultralytics>=8.0
